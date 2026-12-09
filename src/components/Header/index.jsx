@@ -1,6 +1,6 @@
 import React from 'react';
-import Logo from '../Logo'
-import Menu from '../Menu';
+import Logo from '../Logo/index.jsx'
+import Menu from '../Menu/index.jsx';
 
 const Header = () => {
   return (

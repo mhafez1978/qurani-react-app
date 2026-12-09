@@ -1,6 +1,6 @@
 import React from 'react';
-import Header from './components/Header';
-import Content from './components/Content';
+import Header from './components/Header/index.jsx';
+import Content from './components/Content/index.jsx';
 
 import './App.css';
 
